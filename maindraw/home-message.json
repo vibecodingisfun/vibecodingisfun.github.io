@@ -1,21 +1,13 @@
 {
-  "notice": "Big match tomorrow? 🎾\n\n**Match Meal** tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.",
-  "iosNotice": "Big match tomorrow? 🎾\n\n**Match Meal** tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.",
-  "androidNotice": "Big match tomorrow? 🎾\n\n**Match Meal** tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.",
-  "message": "Big match tomorrow? 🎾\n\nMatch Meal tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.\nApp Store: https://apps.apple.com/app/maindraw/id6810411828\nGoogle Play: https://play.google.com/store/apps/details?id=com.botao.maindraw",
-  "iosMessage": "Big match tomorrow? 🎾\n\nMatch Meal tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.\nApp Store: https://apps.apple.com/app/maindraw/id6810411828",
-  "androidMessage": "Big match tomorrow? 🎾\n\nMatch Meal tells you what your player should eat the night before, the morning of, and between matches. Snap a photo of any meal to see how it scores.\nGoogle Play: https://play.google.com/store/apps/details?id=com.botao.maindraw",
+  "notice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
+  "iosNotice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
+  "androidNotice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
+  "message": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
+  "iosMessage": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
+  "androidMessage": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
   "card": {
     "version": 1,
-    "id": "2026-11-26T02:57:42Z",
-    "accent": "green",
-    "image": {
-      "url": "https://vibecodingisfun.github.io/maindraw/notice/match-meal-score.jpg",
-      "alt": "A Match Meal score of 90, Great plate: pasta with tomato sauce, grilled chicken and a banana."
-    },
-    "button": {
-      "label": "Update MainDraw",
-      "link": "store"
-    }
+    "id": "2026-11-29T14:44:49Z",
+    "accent": "green"
   }
 }
