@@ -1,13 +1,13 @@
 {
-  "notice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
-  "iosNotice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
-  "androidNotice": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in **How to Use** on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\n[Watch the video](https://vibecodingisfun.github.io/maindraw/intro-video.html)",
-  "message": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
-  "iosMessage": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
-  "androidMessage": "New to MainDraw? 🎾\n\nWatch the 2-minute intro video in How to Use on the Home tab. It shows how to read a roster and look up rankings and UTR.\n\nWatch the video https://vibecodingisfun.github.io/maindraw/intro-video.html",
+  "notice": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\n**Scorecard → Matches → +**, turn on **Final score only**. Save the match, open it, and add notes.",
+  "iosNotice": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\n**Scorecard → Matches → +**, turn on **Final score only**. Save the match, open it, and add notes.",
+  "androidNotice": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\n**Scorecard → Matches → +**, turn on **Final score only**. Save the match, open it, and add notes.",
+  "message": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\nScorecard → Matches → +, turn on Final score only. Save the match, open it, and add notes.",
+  "iosMessage": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\nScorecard → Matches → +, turn on Final score only. Save the match, open it, and add notes.",
+  "androidMessage": "Did you know you can record only the final score, then ask your kids to write a match reflection?\n\nScorecard → Matches → +, turn on Final score only. Save the match, open it, and add notes.",
   "card": {
     "version": 1,
-    "id": "2026-11-29T14:44:49Z",
+    "id": "2026-12-02T22:45:22Z",
     "accent": "green"
   }
 }
