@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GrowGrid 公告</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root {
+      --paper: #F6F3EE; --raised: #FBF9F6; --shade: #E7E1D8; --hair: #DDD6CB;
+      --ink: #1C1917; --soft: #6B6560; --faint: #A8A29A;
+      --per: #C4553A; --perd: #A8432B; --wash: #F3E3DC; --washline: #EBCFC3;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--ink); background: var(--paper);
+      font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif; }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 1rem; padding: 1.6rem 6vw 1rem; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 3.6vw, 2.8rem); letter-spacing: -0.02em; }
+    header p { margin: 0.35rem 0 0; color: var(--soft); max-width: 38rem; }
+    .apps { display: flex; gap: 0.3rem; background: var(--shade); padding: 0.25rem; border-radius: 999px; }
+    .apps a, .apps span { padding: 0.45rem 0.9rem; border-radius: 999px; font-weight: 600; font-size: 0.92rem; text-decoration: none; color: var(--soft); }
+    .apps span { background: var(--raised); color: var(--ink); }
+    main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr); gap: 1.25rem; padding: 0 6vw 3rem; }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+    section, aside { background: var(--raised); border: 1px solid var(--hair); border-radius: 1.1rem; padding: 1.2rem 1.25rem 1.3rem; }
+    label { display: block; font-weight: 600; margin-bottom: 0.4rem; }
+    .field { margin-top: 1.1rem; }
+    .field:first-child { margin-top: 0; }
+    textarea, input[type="text"], input[type="password"], select {
+      width: 100%; border: 1px solid var(--hair); border-radius: 0.75rem; padding: 0.7rem 0.85rem;
+      font: inherit; color: inherit; background: #fff; }
+    textarea { min-height: 6.5rem; resize: vertical; }
+    textarea:focus, input:focus, select:focus { outline: 2px solid var(--per); border-color: var(--per); }
+    .hint { color: var(--soft); font-size: 0.88rem; margin: 0.35rem 0 0; }
+    .hint code { background: var(--shade); padding: 0 0.3rem; border-radius: 0.3rem; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+    .row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 0.9rem; }
+    button { border: 0; border-radius: 999px; padding: 0.65rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer; }
+    button.primary { background: var(--ink); color: var(--paper); }
+    button.quiet { background: transparent; color: var(--perd); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .swatches { display: flex; gap: 0.5rem; }
+    .swatch { border: 1px solid var(--hair); background: #fff; color: var(--ink); font-weight: 500; }
+    .swatch[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+    .swatch i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 0.25rem; margin-right: 0.4rem; vertical-align: -1px; }
+    .status { color: var(--soft); font-size: 0.92rem; }
+    .problems { color: var(--perd); margin: 1rem 0 0; padding-left: 1.2rem; }
+    details { margin-top: 1.2rem; border-top: 1px dashed var(--hair); padding-top: 1rem; }
+    details summary { cursor: pointer; font-weight: 600; }
+    .toggles { display: flex; gap: 0.3rem; margin-bottom: 0.7rem; }
+    .toggles button { padding: 0.35rem 0.8rem; background: var(--shade); color: var(--soft); font-size: 0.88rem; }
+    .toggles button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    .phone { width: min(100%, 19rem); margin: 0 auto; background: #111; border-radius: 2.2rem; padding: 0.55rem; }
+    .screen { background: var(--paper); border-radius: 1.75rem; padding: 2.2rem 1.05rem 1.2rem; min-height: 30rem; }
+    .app { font-size: 1.55rem; font-weight: 700; }
+    .tag { font-size: 0.82rem; margin-top: 0.3rem; line-height: 1.45; }
+    .card { margin-top: 0.9rem; border-radius: 0.8rem; border: 1px solid var(--hair); background: var(--raised); padding: 0.65rem 0.6rem 0.75rem 0.8rem; }
+    .card.persimmon { background: var(--wash); border-color: var(--washline); }
+    .card .head { display: flex; align-items: center; gap: 0.35rem; font-size: 0.68rem; font-weight: 600; color: var(--soft); }
+    .card.persimmon .head { color: var(--perd); }
+    .card .dot { width: 1rem; height: 1rem; border-radius: 0.3rem; background: var(--ink); color: var(--paper); font-size: 0.55rem; display: grid; place-items: center; }
+    .card.persimmon .dot { background: var(--per); }
+    .card .x { margin-left: auto; color: var(--faint); }
+    .card .text { font-size: 0.78rem; line-height: 1.45; margin-top: 0.3rem; padding-right: 0.9rem; }
+    .card .text a { color: var(--perd); }
+    .card img { display: block; margin: 0.6rem auto 0; border-radius: 0.6rem; object-fit: cover; }
+    .card img.wide { width: 100%; aspect-ratio: 2 / 1; }
+    .card img.square { width: 60%; aspect-ratio: 1; }
+    .card .btn { display: block; margin-top: 0.6rem; margin-right: 0.5rem; text-align: center; border-radius: 0.6rem; padding: 0.5rem; font-size: 0.78rem; font-weight: 600; background: var(--ink); color: var(--paper); }
+    .card.persimmon .btn { background: var(--per); }
+    .empty { color: var(--soft); font-size: 0.82rem; margin-top: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, 2.6rem); gap: 0.2rem; justify-content: center; margin-top: 1.4rem; }
+    .grid i { height: 2.6rem; border-radius: 0.45rem; background: var(--shade); }
+    .grid i:last-child { background: var(--per); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>GrowGrid 公告</h1>
+      <p>写一条公告，发布后显示在 GrowGrid 首页标语下面。和 MainDraw 共用这个网站和同一个 GitHub token。</p>
+    </div>
+    <nav class="apps"><a href="../maindraw/dashboard.html">MainDraw</a><span>GrowGrid</span></nav>
+  </header>
+  <main>
+    <section>
+      <div class="field">
+        <label for="notice-en">英文（必填）</label>
+        <textarea id="notice-en" placeholder="New: **Tidy your library**. Swipe left to delete, right to keep. [Try it](tidy)"></textarea>
+      </div>
+      <div class="field">
+        <label for="notice-zh">中文（可选，不填时中文用户看英文）</label>
+        <textarea id="notice-zh" placeholder="新功能：**整理相册**。左滑删除，右滑保留。[去看看](tidy)"></textarea>
+        <p class="hint"><code>**加粗**</code>，<code>[文字](链接)</code>。链接可以是 <code>pro</code>（付费页）、<code>tidy</code>（整理相册）、<code>store</code>（App Store），或 vibecodingisfun.github.io、apps.apple.com 上的 https 网址。最多 280 字。</p>
+      </div>
+      <div class="field">
+        <label>颜色</label>
+        <div class="swatches" id="swatches">
+          <button type="button" class="swatch" data-accent="paper"><i style="background:#FBF9F6;border:1px solid #DDD6CB"></i>纸色（普通公告）</button>
+          <button type="button" class="swatch" data-accent="persimmon"><i style="background:#C4553A"></i>柿子色（活动）</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="image-file">图片（可选）</label>
+        <input id="image-file" type="file" accept="image/jpeg,image/png,image/webp">
+        <p class="hint">2:1 宽图或 1:1 方图，最大 400 KB、2400 像素。<span id="image-current"></span></p>
+        <div class="row" style="margin-top:0.4rem"><button class="quiet" id="image-remove" type="button" hidden>去掉图片</button></div>
+        <label for="image-alt" style="margin-top:0.5rem">图片说明（读屏用）</label>
+        <input id="image-alt" type="text" placeholder="例如：A finished birthday grid">
+      </div>
+      <div class="field">
+        <label for="button-link">按钮（可选）</label>
+        <select id="button-link">
+          <option value="">没有按钮</option>
+          <option value="pro">打开付费页</option>
+          <option value="tidy">打开整理相册</option>
+          <option value="store">打开 App Store</option>
+        </select>
+        <div class="two" id="button-labels" style="margin-top:0.6rem">
+          <input id="button-label" type="text" maxlength="40" placeholder="英文，例如 Remove the mark">
+          <input id="button-label-zh" type="text" maxlength="40" placeholder="中文，例如 去掉水印">
+        </div>
+      </div>
+      <ul class="problems" id="problems" hidden></ul>
+      <div class="row">
+        <button class="primary" id="publish" type="button">发布</button>
+        <button class="quiet" id="clear" type="button">清空</button>
+        <span class="status" id="status">正在读取网站上的文件…</span>
+      </div>
+      <details>
+        <summary>发布用的 GitHub token</summary>
+        <p class="status">和 MainDraw 公告页共用，只存在这台浏览器里，不会写进网页。需要一个能改 vibecodingisfun.github.io 仓库文件的 token。</p>
+        <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+        <div class="row"><button class="primary" id="save-token" type="button">记住 token</button></div>
+      </details>
+    </section>
+    <aside>
+      <div class="toggles" id="toggles">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+      <div class="phone"><div class="screen">
+        <div class="app">GrowGrid</div>
+        <div class="tag" id="tagline">把孩子每年的一张照片，收成朋友圈九宫格。</div>
+        <div id="preview"></div>
+        <div class="empty" id="preview-empty">没有公告。首页标语下面是空的。</div>
+        <div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div></div>
+    </aside>
+  </main>
+  <script src="notice-rules.js"></script>
+  <script>
+    const R = window.GrowGridNoticeRules;
+    const repo = "vibecodingisfun/vibecodingisfun.github.io";
+    const path = "growgrid/home-message.json";
+    const siteBase = "https://vibecodingisfun.github.io/";
+    // Same key as MainDraw's page: both pages live on this site, so one saved token serves both.
+    const tokenKey = "maindrawDeskToken";
+    const $ = (q) => document.querySelector(q);
+    const status = $("#status");
+    const state = { accent: "paper", lang: "zh", imageUrl: null, imageFile: null, imagePreview: null, imageShape: null };
+    const taglines = { zh: "把孩子每年的一张照片，收成朋友圈九宫格。", en: "One photo of your child for every year, in one grid." };
+
+    function escapeHtml(t) { return t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+    function currentForm() {
+      const link = $("#button-link").value;
+      const hasImage = !!(state.imageUrl || state.imageFile);
+      return {
+        notice: $("#notice-en").value,
+        noticeZh: $("#notice-zh").value,
+        accent: state.accent,
+        image: hasImage ? { url: state.imageUrl || pendingImageUrl(), alt: $("#image-alt").value } : null,
+        button: link ? { label: $("#button-label").value, labelZh: $("#button-label-zh").value, link } : null
+      };
+    }
+
+    function pendingImageUrl() {
+      if (!state.imageFile) return null;
+      const ext = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" }[state.imageFile.type] || "jpg";
+      const slug = state.imageFile.name.replace(/\.[^.]+$/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "image";
+      return siteBase + "growgrid/notice/" + new Date().toISOString().slice(0, 10) + "-" + slug + "." + ext;
+    }
+
+    function render() {
+      const form = currentForm();
+      const zh = state.lang === "zh";
+      const text = ((zh && form.noticeZh.trim()) || form.notice).trim();
+      $("#tagline").textContent = taglines[state.lang];
+      $("#button-labels").hidden = !form.button;
+      const preview = $("#preview");
+      const showing = !!form.notice.trim();
+      $("#preview-empty").hidden = showing;
+      $("#preview-empty").textContent = zh ? "没有公告。首页标语下面是空的。" : "No notice. Nothing under the tagline.";
+      if (!showing) {
+        preview.innerHTML = "";
+      } else {
+        const textHtml = R.parse(text).map((s) => {
+          let html = escapeHtml(s.text);
+          if (s.bold) html = "<strong>" + html + "</strong>";
+          if (s.link === null) return html;
+          return R.resolveLink(s.link) ? '<a href="#" title="' + escapeHtml(s.link) + '">' + html + "</a>" : html;
+        }).join("");
+        const imageSrc = state.imagePreview || state.imageUrl;
+        const imageHtml = imageSrc && state.imageShape
+          ? '<img class="' + state.imageShape + '" src="' + escapeHtml(imageSrc) + '" alt="' + escapeHtml(form.image ? form.image.alt : "") + '">' : "";
+        const label = form.button ? ((zh && form.button.labelZh.trim()) || form.button.label.trim()) : "";
+        const buttonHtml = label ? '<span class="btn">' + escapeHtml(label) + "</span>" : "";
+        preview.innerHTML = '<div class="card ' + state.accent + '"><div class="head"><span class="dot">◀</span>' + (zh ? "公告" : "Notice") +
+          '<span class="x">✕</span></div><div class="text">' + textHtml + "</div>" + imageHtml + buttonHtml + "</div>";
+      }
+      const list = R.problems(form);
+      const problems = $("#problems");
+      problems.hidden = list.length === 0;
+      problems.innerHTML = list.map((p) => "<li>" + escapeHtml(p) + "</li>").join("");
+      $("#publish").disabled = list.length > 0 || !showing;
+      $("#image-remove").hidden = !(state.imageUrl || state.imageFile);
+      $("#image-current").textContent = state.imageUrl ? " 现在的图片：" + state.imageUrl.replace(siteBase, "") : "";
+      document.querySelectorAll(".swatch").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.accent === state.accent)));
+      document.querySelectorAll("#toggles button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));
+    }
+
+    ["#notice-en", "#notice-zh", "#image-alt", "#button-label", "#button-label-zh"].forEach((q) => $(q).addEventListener("input", render));
+    $("#button-link").addEventListener("change", render);
+    $("#swatches").addEventListener("click", (e) => { const b = e.target.closest(".swatch"); if (b) { state.accent = b.dataset.accent; render(); } });
+    $("#toggles").addEventListener("click", (e) => { if (e.target.dataset.lang) { state.lang = e.target.dataset.lang; render(); } });
+    $("#image-remove").addEventListener("click", () => {
+      state.imageUrl = null; state.imageFile = null; state.imagePreview = null; state.imageShape = null;
+      $("#image-file").value = "";
+      render();
+    });
+    $("#image-file").addEventListener("change", () => {
+      const file = $("#image-file").files[0];
+      if (!file) return;
+      const fail = (why) => { status.textContent = "这张图片不能用：" + why; $("#image-file").value = ""; };
+      if (!["image/jpeg", "image/png", "image/webp"].includes(file.type)) return fail("只能用 JPEG、PNG 或 WebP。");
+      if (file.size > R.maxImageBytes) return fail("超过 400 KB。");
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        if (img.naturalWidth > R.maxImagePixels || img.naturalHeight > R.maxImagePixels) return fail("超过 2400 像素。");
+        const shape = R.shape(img.naturalWidth, img.naturalHeight);
+        if (!shape) return fail("比例要是 2:1 或 1:1。");
+        state.imageFile = file; state.imagePreview = url; state.imageShape = shape; state.imageUrl = null;
+        status.textContent = "图片可以用（" + (shape === "wide" ? "宽图" : "方图") + "），发布时上传。";
+        render();
+      };
+      img.onerror = () => fail("读不出来。");
+      img.src = url;
+    });
+
+    $("#token").value = localStorage.getItem(tokenKey) || "";
+    $("#save-token").addEventListener("click", () => {
+      const token = $("#token").value.trim();
+      if (!token) { localStorage.removeItem(tokenKey); status.textContent = "这台浏览器不再记住 token。"; return; }
+      localStorage.setItem(tokenKey, token);
+      status.textContent = "token 只留在这台浏览器。";
+    });
+
+    async function readPublic() {
+      const res = await fetch("home-message.json?ts=" + Date.now(), { cache: "no-store" });
+      if (res.status === 404) { status.textContent = "网站上还没有公告文件，第一次发布时会建好。"; render(); return; }
+      const file = await res.json();
+      $("#notice-en").value = typeof file.notice === "string" ? file.notice : "";
+      $("#notice-zh").value = typeof file.noticeZh === "string" ? file.noticeZh : "";
+      const card = file.card && typeof file.card === "object" ? file.card : null;
+      if (card && file.notice) {
+        if (R.accents[card.accent]) state.accent = card.accent;
+        if (card.image && R.allowedImageUrl(card.image.url || "")) {
+          state.imageUrl = card.image.url;
+          $("#image-alt").value = card.image.alt || "";
+          const probe = new Image();
+          probe.onload = () => { state.imageShape = R.shape(probe.naturalWidth, probe.naturalHeight); render(); };
+          probe.src = card.image.url;
+        }
+        if (card.button) {
+          $("#button-link").value = R.places[card.button.link] ? card.button.link : "";
+          $("#button-label").value = card.button.label || "";
+          $("#button-label-zh").value = card.button.labelZh || "";
+        }
+      }
+      status.textContent = file.notice ? "网站上现在有一条公告。" : "网站上现在没有公告。";
+      render();
+    }
+
+    function gh(token, filePath, options) {
+      return fetch("https://api.github.com/repos/" + repo + "/contents/" + filePath, {
+        ...options,
+        headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json", "Content-Type": "application/json" }
+      });
+    }
+    function toBase64Text(text) { return btoa(unescape(encodeURIComponent(text))); }
+    async function toBase64File(file) {
+      const bytes = new Uint8Array(await file.arrayBuffer());
+      let binary = "";
+      for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+      return btoa(binary);
+    }
+    async function waitForPublic(url) {
+      for (let i = 0; i < 40; i += 1) {
+        try { if ((await fetch(url + "?ts=" + Date.now(), { cache: "no-store" })).ok) return true; } catch (e) { /* not yet */ }
+        status.textContent = "图片已上传，等网站上能读到（" + (i + 1) * 5 + " 秒）…";
+        await new Promise((r) => setTimeout(r, 5000));
+      }
+      return false;
+    }
+
+    async function publish(clear) {
+      const token = localStorage.getItem(tokenKey);
+      if (!token) { status.textContent = "先在下面记住一个能改仓库的 GitHub token。"; $("details").open = true; return; }
+      const form = clear ? { notice: "", noticeZh: "" } : currentForm();
+      if (!clear && R.problems(form).length) { render(); return; }
+      const buttons = document.querySelectorAll("button");
+      buttons.forEach((b) => { b.disabled = true; });
+      try {
+        // 1. Upload a new image under a name that is not taken, and wait until the site serves it.
+        if (!clear && state.imageFile) {
+          const imageUrl = pendingImageUrl();
+          const imagePath = imageUrl.replace(siteBase, "");
+          if ((await gh(token, imagePath, { method: "GET" })).ok) throw new Error("已经有一张同名的图片，请改一下文件名再选。");
+          status.textContent = "正在上传图片…";
+          const put = await gh(token, imagePath, {
+            method: "PUT",
+            body: JSON.stringify({ message: "GrowGrid notice image", content: await toBase64File(state.imageFile), branch: "main" })
+          });
+          if (!put.ok) throw new Error((await put.json()).message || "图片没有传上");
+          if (!(await waitForPublic(imageUrl))) throw new Error("图片传上了，但网站上还读不到，过几分钟再发布。");
+          state.imageUrl = imageUrl; state.imageFile = null; state.imagePreview = null;
+          form.image.url = imageUrl;
+        }
+        // 2. Write the notice file with a new id. The first publish creates it.
+        status.textContent = "正在写到网站…";
+        const current = await gh(token, path, { method: "GET" });
+        let sha;
+        if (current.ok) sha = (await current.json()).sha;
+        else if (current.status !== 404) throw new Error((await current.json()).message || "读不到文件");
+        const payload = R.buildFile(form, R.newId());
+        const saved = await gh(token, path, {
+          method: "PUT",
+          body: JSON.stringify({
+            message: payload.notice ? "Update GrowGrid home notice" : "Clear GrowGrid home notice",
+            content: toBase64Text(JSON.stringify(payload, null, 2) + "\n"),
+            ...(sha ? { sha } : {}),
+            branch: "main"
+          })
+        });
+        const result = await saved.json();
+        if (!saved.ok) throw new Error(result.message || "没有写上");
+        status.textContent = "已写上。手机大约 10 分钟内回到首页能看到。";
+      } catch (error) {
+        status.textContent = "没写上：" + error.message;
+      } finally {
+        buttons.forEach((b) => { b.disabled = false; });
+        render();
+      }
+    }
+
+    $("#publish").addEventListener("click", () => publish(false));
+    $("#clear").addEventListener("click", () => {
+      ["#notice-en", "#notice-zh", "#image-alt", "#button-label", "#button-label-zh"].forEach((q) => { $(q).value = ""; });
+      $("#button-link").value = "";
+      state.imageUrl = null; state.imageFile = null; state.imagePreview = null; state.imageShape = null;
+      render();
+      publish(true);
+    });
+
+    readPublic().catch(() => { status.textContent = "现在读不到网站上的文件。"; render(); });
+  </script>
+</body>
+</html>
