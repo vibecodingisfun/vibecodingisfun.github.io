@@ -1,0 +1,9 @@
+{
+  "notice": "New: **Tidy your library**. Swipe left to delete, right to keep, and get deleted photos back within 30 days. [Try it](tidy)",
+  "noticeZh": "新功能：**整理相册**。左滑删除，右滑保留，删掉的照片 30 天内能找回。[去看看](tidy)",
+  "card": {
+    "version": 1,
+    "id": "2026-12-02T20:26:50Z",
+    "accent": "paper"
+  }
+}
