@@ -1,13 +1,13 @@
 {
-  "notice": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
-  "iosNotice": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
-  "androidNotice": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
+  "notice": "Thank you, early supporters. You helped build MainDraw.\n\nOn **Dec 6 at 9 PM ET**, it moves to its regular price: **$6.99/month or $49.99/year**. Today's price is a deep early-supporter discount.\n\nSubscribe before then and **keep today's price** as long as your subscription stays active.",
+  "iosNotice": "Thank you, early supporters. You helped build MainDraw.\n\nOn **Dec 6 at 9 PM ET**, it moves to its regular price: **$6.99/month or $49.99/year**. Today's price is a deep early-supporter discount.\n\nSubscribe before then and **keep today's price** as long as your subscription stays active.",
+  "androidNotice": "Thank you, early supporters. You helped build MainDraw.\n\nOn **Dec 6 at 9 PM ET**, it moves to its regular price: **$6.99/month or $49.99/year**. Today's price is a deep early-supporter discount.\n\nSubscribe before then and **keep today's price** as long as your subscription stays active.",
   "message": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
   "iosMessage": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
   "androidMessage": "Thank you, early supporters. You helped build MainDraw.\n\nOn Dec 6 at 9 PM ET, it moves to its regular price: $6.99/month or $49.99/year. Today's price is a deep early-supporter discount.\n\nSubscribe before then and keep today's price as long as your subscription stays active.",
   "card": {
     "version": 1,
-    "id": "2026-12-04T04:07:45Z",
-    "accent": "green"
+    "id": "2026-12-04T04:09:40Z",
+    "accent": "orange"
   }
 }
