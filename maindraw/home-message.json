@@ -1,9 +1,21 @@
 {
-  "notice": null,
-  "iosNotice": null,
-  "androidNotice": null,
-  "message": null,
-  "iosMessage": null,
-  "androidMessage": null,
-  "card": null
+  "notice": "**New: Season Recap.** The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen **Home → Tools → Season Recap**, tap **Update from USTA**, and pick your player. [Update MainDraw](store) to get it.",
+  "iosNotice": "**New: Season Recap.** The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen **Home → Tools → Season Recap**, tap **Update from USTA**, and pick your player. [Update MainDraw](store) to get it.",
+  "androidNotice": "**New: Season Recap.** The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen **Home → Tools → Season Recap**, tap **Update from USTA**, and pick your player. [Update MainDraw](store) to get it.",
+  "message": "New: Season Recap. The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen Home → Tools → Season Recap, tap Update from USTA, and pick your player. Update MainDraw to get it.\nApp Store: https://apps.apple.com/app/maindraw/id6810411828\nGoogle Play: https://play.google.com/store/apps/details?id=com.botao.maindraw",
+  "iosMessage": "New: Season Recap. The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen Home → Tools → Season Recap, tap Update from USTA, and pick your player. Update MainDraw to get it.\nApp Store: https://apps.apple.com/app/maindraw/id6810411828",
+  "androidMessage": "New: Season Recap. The year is almost over, a great time to look back on every match.\n\nMainDraw reads your player's USTA tournaments and results for 2026 and sums up the season: win–loss, matches, tournaments, comeback wins, and every place you traveled. Then it makes a card you can share with family.\n\nOpen Home → Tools → Season Recap, tap Update from USTA, and pick your player. Update MainDraw to get it.\nGoogle Play: https://play.google.com/store/apps/details?id=com.botao.maindraw",
+  "card": {
+    "version": 1,
+    "id": "2026-12-08T12:54:59Z",
+    "accent": "green",
+    "image": {
+      "url": "https://vibecodingisfun.github.io/maindraw/notice/2026-12-08-season-recap-2026.jpg",
+      "alt": "A Season Recap card: 27–39 win–loss, 66 matches, 39 tournaments in 2026."
+    },
+    "button": {
+      "label": "Update MainDraw",
+      "link": "store"
+    }
+  }
 }
