@@ -1,11 +1,16 @@
 {
   "notice": "New in **GrowGrid 1.4**: **Similar photos** keeps the best shot of each group, **Person picks** finds someone's best photos of each year, and **On this day** shows this date in past years.",
-  "noticeZh": "**GrowGrid 1.4 新功能**：**清理相似照片**，每组留最好的一张；**人物精选**，挑出一个人每年拍得最好的照片；**那年今日**，看看往年的今天拍了什么。",
   "card": {
     "version": 1,
-    "id": "2026-12-21T01:33:40Z",
+    "id": "2026-12-21T01:44:58Z",
     "accent": "persimmon",
-    "image": {"url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-4.jpg", "alt": "Similar photos, Person picks and On this day"},
-    "button": {"label": "Update now", "labelZh": "去更新", "link": "store"}
+    "image": {
+      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-4.jpg",
+      "alt": "Similar photos, Person picks and On this day"
+    },
+    "button": {
+      "label": "Update now",
+      "link": "store"
+    }
   }
 }
