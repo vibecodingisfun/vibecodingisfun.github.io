@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GrowGrid — a friend invited you</title>
+<style>
+  body{margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#F6F3EE;color:#1C1917}
+  main{max-width:440px;margin:0 auto;padding:40px 24px}
+  img.icon{width:72px;height:72px;border-radius:16px}
+  h1{font-size:26px;margin:16px 0 8px}
+  p{color:#6B6560}
+  .code{font:600 28px/1 ui-monospace,Menlo,monospace;letter-spacing:4px;background:#fff;border:1px solid #DDD6CB;border-radius:14px;padding:16px;text-align:center;margin:20px 0}
+  a.btn,button{display:block;width:100%;box-sizing:border-box;text-align:center;padding:14px;border-radius:14px;border:0;font:600 17px/1.2 inherit;margin:10px 0;text-decoration:none;cursor:pointer}
+  .primary{background:#C4553A;color:#fff}
+  .secondary{background:#fff;color:#1C1917;border:1px solid #DDD6CB!important}
+  ol{color:#6B6560;padding-left:20px}
+  small{color:#A8A29A}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="../../growgrid-icon.png" alt="" onerror="this.style.display='none'">
+  <h1 id="t">A friend invited you to GrowGrid</h1>
+  <p id="s">One photo a year, one square each — watch your child grow. Photos are matched on your phone and never uploaded.</p>
+  <div class="code" id="code">—</div>
+  <a class="btn primary" id="ios" href="https://apps.apple.com/app/id6841190574?ct=invite">Download on the App Store</a>
+  <ol id="steps">
+    <li>Install GrowGrid.</li>
+    <li>Go back to your friend&rsquo;s message and tap the invite link again — it opens GrowGrid. (Or copy the code and type it in Settings › Invite friends.)</li>
+    <li>Get 1 month of Pro free. Save your first work and your friend gets one step closer to free Pro.</li>
+  </ol>
+  <button class="secondary" id="copy">Copy code</button>
+  <a class="btn secondary" id="android" href="https://play.google.com/store/apps/details?id=com.growgrid.growgrid&referrer=utm_source%3Dinvite">Get it on Google Play</a>
+  <p><small id="n">Invites count on iPhone with iOS 18.4 or later. The free month renews monthly unless you cancel; Apple shows the price first.</small></p>
+</main>
+<script>
+(function(){
+  var c=(new URLSearchParams(location.search).get('c')||'').toUpperCase();
+  if(!/^[A-HJKMNP-Z2-9]{8}$/.test(c)) c='';
+  var zh=/^zh/i.test(navigator.language||'');
+  var $=function(i){return document.getElementById(i)};
+  $('code').textContent=c||'—';
+  var android=/android/i.test(navigator.userAgent);
+  if(android){ $('ios').style.display='none'; $('steps').style.display='none'; }
+  else { $('android').className='btn secondary'; }
+  $('copy').onclick=function(){ if(navigator.clipboard&&c){ navigator.clipboard.writeText(c); $('copy').textContent=zh?'已复制':'Copied'; } };
+  if(zh){
+    document.documentElement.lang='zh';
+    document.title='GrowGrid — 朋友邀请你';
+    $('t').textContent='朋友邀请你用 GrowGrid';
+    $('s').textContent='一年一张照片，一格一年，看孩子长大。照片在手机上匹配，从不上传。';
+    $('ios').textContent='在 App Store 下载';
+    $('steps').innerHTML='<li>安装 GrowGrid。</li><li>回到朋友发给你的消息，再点一次邀请链接，就会打开 GrowGrid。（也可以复制邀请码，在「设置 › 邀请朋友」里输入。）</li><li>免费用 1 个月 Pro。保存你的第一张作品，你的朋友就离免费 Pro 更近一步。</li>';
+    $('copy').textContent='复制邀请码';
+    $('android').textContent='在 Google Play 下载';
+    $('n').textContent='邀请只在 iOS 18.4 或更新的 iPhone 上计算。免费月之后按月续订，可随时取消；Apple 会先显示价格。';
+  }
+})();
+</script>
+</body>
+</html>
