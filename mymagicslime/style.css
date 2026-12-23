@@ -1,0 +1,35 @@
+@font-face { font-family: Fraunces; src: url(Fraunces.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Figtree; src: url(Figtree.ttf) format("truetype"); font-weight: 300 900; font-display: swap; }
+:root { --ink: #2a2342; --quiet: #5b5375; --wax: #ecc3d6; --field: #f3f0f9; }
+* { box-sizing: border-box; margin: 0; }
+html { color: var(--ink); font: 400 1.0625rem/1.55 Figtree, system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+a { color: inherit; }
+h1 { font: 650 clamp(2.1rem, 1.4rem + 3.4vw, 4.2rem)/1.05 Fraunces, Georgia, serif; letter-spacing: -0.015em; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* The first page: the slime fills the screen, as it does in the app, and a card lies on it. */
+.play { min-height: 100svh; background: var(--wax); display: grid; }
+.play video { grid-area: 1 / 1; width: 100%; height: 100svh; object-fit: cover; position: sticky; top: 0; display: block; }
+.card { grid-area: 1 / 1; align-self: end; z-index: 1; margin: 55svh 12px 12px; padding: 26px 24px 22px; background: #fff; border-radius: 32px; }
+.card p { margin-top: 16px; max-width: 34em; }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.stores a { flex: 1 1 9.5rem; padding: 15px 20px; border-radius: 999px; background: var(--ink); color: #fff; text-align: center; text-decoration: none; font-weight: 700; }
+.stores a:hover { background: #40365f; }
+.small { color: var(--quiet); font-size: 0.9375rem; }
+.sound { grid-area: 1 / 1; z-index: 1; justify-self: end; align-self: start; margin: 14px; padding: 12px 18px; border: 0; border-radius: 999px; background: #fff; color: var(--ink); font: 700 1rem Figtree, system-ui, sans-serif; cursor: pointer; }
+
+@media (min-width: 820px) {
+  .play { grid-template-columns: 1fr minmax(340px, 46svh); }
+  .play video, .sound { grid-area: 1 / 2; }
+  .card { grid-area: 1 / 1; align-self: center; margin: 0; padding: 48px clamp(40px, 7vw, 120px); background: none; border-radius: 0; }
+  .card p { font-size: 1.1875rem; }
+  .card .small { font-size: 1rem; }
+  .stores a { flex: 0 1 13rem; }
+}
+
+/* The privacy page: only words. */
+.words { max-width: 40rem; margin: 0 auto; padding: 48px 24px 80px; }
+.words h1 { font-size: clamp(2rem, 1.5rem + 2vw, 2.8rem); }
+.words h2 { margin-top: 1.9em; font: 700 1.125rem/1.35 Figtree, system-ui, sans-serif; }
+.words p { margin-top: 0.4em; }
+.words h1 + p { margin-top: 1em; font-size: 1.1875rem; }
