@@ -1,16 +1,18 @@
 {
-  "notice": "New in **GrowGrid 1.4**: **Similar photos** keeps the best shot of each group, **Person picks** finds someone's best photos of each year, and **On this day** shows this date in past years.",
+  "notice": "New in **GrowGrid 1.5**: **Trip albums** turn the photos of one trip into an album, with the best ones picked for you. **Growth album** finds the best photos of someone for every month, and makes a year recap or a photo book with turning pages.",
+  "noticeZh": "**GrowGrid 1.5** 两个新功能：**旅行相册**把一次旅行的照片做成一册，还能帮你挑出精选；**成长相册**每个月挑出最好的照片，一年排成一本，能做年度回顾，也能做成会翻页的电子相册。",
   "card": {
     "version": 1,
-    "id": "2026-12-21T01:44:58Z",
+    "id": "2026-12-23T23:06:29Z",
     "accent": "persimmon",
     "image": {
-      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-4.jpg",
-      "alt": "Similar photos, Person picks and On this day"
+      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-5.jpg",
+      "alt": "Trip albums and Growth album"
     },
     "button": {
       "label": "Update now",
-      "link": "store"
+      "link": "store",
+      "labelZh": "更新到最新版"
     }
   },
   "referral": true
