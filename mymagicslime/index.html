@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- The page people share from the app. When the app is on Google Play, add its link after the App Store's. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Magic Slime: slime you can feel</title>
+<meta name="description" content="Dip your slime in wax, crack it open, cut it, pop its bubbles. No ads, no account.">
+<meta name="theme-color" content="#ecc3d6">
+<meta property="og:title" content="My Magic Slime: slime you can feel">
+<meta property="og:description" content="Dip your slime in wax and crack it open.">
+<meta property="og:image" content="https://vibecodingisfun.github.io/mymagicslime/wax.jpg">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="play">
+  <video src="wax.mp4" poster="wax.jpg" muted loop playsinline preload="metadata"
+    aria-label="Fingers crack a pink wax shell and yellow and pink slime comes out. Recorded in the app."></video>
+  <button class="sound" type="button" aria-pressed="false">Sound on</button>
+  <div class="card">
+    <h1>Slime you can feel</h1>
+    <p>Press it, pull it, dip it in wax and crack the shell. My Magic Slime answers with a sound and a small buzz under your finger.</p>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/id6851383411">App Store</a>
+    </div>
+    <p class="small">Free to download. One purchase opens everything. No ads, no subscription, no account. <a href="privacy.html">Privacy</a> <a href="support.html">Help</a></p>
+  </div>
+</main>
+<script>
+const video = document.querySelector('video'), sound = document.querySelector('.sound');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+sound.onclick = () => {
+  const on = video.muted || video.paused;
+  video.muted = !on;
+  if (on) { if (video.currentTime > 1) video.currentTime = 0; video.play(); }
+  sound.textContent = on ? 'Sound off' : 'Sound on';
+  sound.setAttribute('aria-pressed', on);
+};
+</script>
+</body>
+</html>
