@@ -148,7 +148,7 @@
       </div></div>
     </aside>
   </main>
-  <script src="notice-rules.js"></script>
+  <script src="notice-rules.js?v=2"></script>
   <script>
     const R = window.GrowGridNoticeRules;
     const repo = "vibecodingisfun/vibecodingisfun.github.io";
@@ -332,9 +332,16 @@
         status.textContent = "正在写到网站…";
         const current = await gh(token, path, { method: "GET" });
         let sha;
-        if (current.ok) sha = (await current.json()).sha;
-        else if (current.status !== 404) throw new Error((await current.json()).message || "读不到文件");
-        const payload = R.buildFile(form, R.newId());
+        let live = null;
+        if (current.ok) {
+          const found = await current.json();
+          sha = found.sha;
+          // Keep the file's other settings, such as the invite switch.
+          try { live = R.readContent(found.content); } catch (e) {
+            throw new Error("网站上的公告文件读不懂。为了不丢掉邀请开关，这次没有写。");
+          }
+        } else if (current.status !== 404) throw new Error((await current.json()).message || "读不到文件");
+        const payload = R.buildFile(form, R.newId(), live);
         const saved = await gh(token, path, {
           method: "PUT",
           body: JSON.stringify({
