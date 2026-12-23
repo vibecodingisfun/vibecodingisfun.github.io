@@ -107,8 +107,23 @@
   /**
    * The whole file. `id` is the publish time. A clear keeps a card with its
    * time, so the app can refuse a stale copy of the notice it replaces.
+   * `current` is the live file: whatever it holds besides the notice, such as
+   * the `referral` switch for invites, is kept in both cases.
    */
-  function buildFile(form, id) {
+  function buildFile(form, id, current) {
+    const { notice: _n, noticeZh: _z, card: _c, ...others } = current || {};
+    return { ...noticePart(form, id), ...others };
+  }
+
+  /** The live file from GitHub's base64 answer. Throws when it is not a JSON object. */
+  function readContent(base64) {
+    const bytes = Uint8Array.from(atob((base64 || "").replace(/\s/g, "")), (c) => c.charCodeAt(0));
+    const file = JSON.parse(new TextDecoder().decode(bytes));
+    if (!file || typeof file !== "object" || Array.isArray(file)) throw new Error("not an object");
+    return file;
+  }
+
+  function noticePart(form, id) {
     const en = (form.notice || "").trim();
     const zh = (form.noticeZh || "").trim();
     if (!en) return { notice: null, noticeZh: null, card: { version: 1, id } };
@@ -129,7 +144,7 @@
 
   const api = {
     appStoreUrl, accents, places, maxTextLength, maxLabelLength, maxImageBytes, maxImagePixels,
-    resolveLink, allowedImageUrl, parse, plainLength, shape, problems, buildFile, newId
+    resolveLink, allowedImageUrl, parse, plainLength, shape, problems, buildFile, readContent, newId
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   root.GrowGridNoticeRules = api;
