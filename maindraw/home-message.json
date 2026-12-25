@@ -1,17 +1,17 @@
 {
-  "notice": null,
-  "iosNotice": "**Trip albums, new in GrowGrid** (from the maker of MainDraw). Back from a tournament or vacation? GrowGrid finds the trip in your photos by date and place and picks the best shots. Flip through it like a real book, then share it as a video or PDF.\n\n[Get GrowGrid on the App Store](https://apps.apple.com/app/id6841190574)",
-  "androidNotice": "**Trip albums, new in GrowGrid** (from the maker of MainDraw). Back from a tournament or vacation? GrowGrid finds the trip in your photos by date and place and picks the best shots. Flip through it like a real book, then share it as a video or PDF.\n\n[Get GrowGrid on Google Play](https://play.google.com/store/apps/details?id=com.growgrid.growgrid)",
-  "message": "Trip albums, new in GrowGrid (from the maker of MainDraw). Back from a tournament or vacation? GrowGrid finds the trip in your photos by date and place and picks the best shots. Flip through it like a real book, then share it as a video or PDF.\n\nApp Store: https://apps.apple.com/app/id6841190574\nGoogle Play: https://play.google.com/store/apps/details?id=com.growgrid.growgrid",
-  "iosMessage": "Trip albums, new in GrowGrid (from the maker of MainDraw). Back from a tournament or vacation? GrowGrid finds the trip in your photos by date and place and picks the best shots. Flip through it like a real book, then share it as a video or PDF.\n\nApp Store: https://apps.apple.com/app/id6841190574",
-  "androidMessage": "Trip albums, new in GrowGrid (from the maker of MainDraw). Back from a tournament or vacation? GrowGrid finds the trip in your photos by date and place and picks the best shots. Flip through it like a real book, then share it as a video or PDF.\n\nGoogle Play: https://play.google.com/store/apps/details?id=com.growgrid.growgrid",
+  "notice": "**Merry Christmas from MainDraw!** Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
+  "iosNotice": "**Merry Christmas from MainDraw!** Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
+  "androidNotice": "**Merry Christmas from MainDraw!** Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
+  "message": "Merry Christmas from MainDraw! Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
+  "iosMessage": "Merry Christmas from MainDraw! Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
+  "androidMessage": "Merry Christmas from MainDraw! Wishing every player, parent and coach a joyful holiday with the people you love. Thank you for being with us this year. See you on court in 2027!",
   "card": {
     "version": 1,
-    "id": "2026-12-24T01:51:15Z",
-    "accent": "orange",
+    "id": "2026-12-25T02:34:17Z",
+    "accent": "green",
     "image": {
-      "url": "https://vibecodingisfun.github.io/maindraw/notice/2026-12-23-growgrid-trips.jpg",
-      "alt": "GrowGrid trip albums: a map of a sample trip from New Jersey to Queens and Philadelphia, next to the finished photo book."
+      "url": "https://vibecodingisfun.github.io/maindraw/notice/2026-12-24-merry-christmas.jpg",
+      "alt": "Merry Christmas from MainDraw: Fuzz the tennis ball in a Santa hat, next to a Christmas tree with tennis ball ornaments."
     }
   }
 }
