@@ -14,7 +14,9 @@ body { margin: 0; color: var(--ink); background: #ECE6F6; font: 16px/1.5 Figtree
 header { padding: 28px 5vw 18px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
 h1 { margin: 0; font: 600 34px/1.2 Fraunces, "PingFang SC", serif; }
 header p { margin: 4px 0 0; color: var(--quiet); }
-nav a { color: var(--ink); margin-left: 14px; }
+.apps { display: flex; gap: 5px; background: var(--line); padding: 4px; border-radius: 99px; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.apps a, .apps span { padding: 7px 14px; border-radius: 99px; color: var(--quiet); text-decoration: none; }
+.apps span { background: #fff; color: var(--ink); }
 main { display: grid; grid-template-columns: minmax(0, 1.25fr) 340px; gap: 24px; padding: 0 5vw 48px; align-items: start; }
 @media (max-width: 860px) { main { grid-template-columns: minmax(0, 1fr); } }
 form { background: #fff; border-radius: 28px; padding: 24px; display: grid; gap: 20px; }
@@ -34,7 +36,10 @@ button:disabled { opacity: .45; cursor: default; }
 .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 ul { margin: 0; padding: 12px 16px 12px 34px; border-radius: 14px; }
 #problems { background: #FBE6EA; color: #8E2036; } #warnings { background: #FFF1C9; color: #5E4300; }
-.phone { position: sticky; top: 20px; height: 640px; border-radius: 40px; padding: 60px 18px; display: grid; place-items: center; background: linear-gradient(160deg, #F2B3AD, #EFE0A0 45%, #EBA79F 75%, #F0E3AE); }
+.phone { position: sticky; top: 20px; height: 700px; border: 11px solid #17132B; border-radius: 48px; overflow: hidden; background: linear-gradient(160deg, #F2B3AD, #EFE0A0 45%, #EBA79F 75%, #F0E3AE); }
+.phone i { position: absolute; width: 46px; height: 46px; border-radius: 50%; background: #fff; }
+.phone .bar { position: absolute; left: 44px; right: 44px; bottom: 20px; height: 74px; border-radius: 30px; background: #fffffff0; display: flex; justify-content: space-around; align-items: center; font-weight: 600; font-size: 14px; }
+#preview { position: absolute; inset: 136px 16px 106px; display: grid; place-items: center; }
 .card { position: relative; width: 100%; max-height: 100%; overflow: auto; background: #fff; border-radius: 28px; box-shadow: 0 10px 30px #2A234240; }
 .card img { display: block; width: 100%; object-fit: cover; }
 .card .in { padding: 18px 20px 20px; }
@@ -49,7 +54,7 @@ ul { margin: 0; padding: 12px 16px 12px 34px; border-radius: 14px; }
 <body>
 <header>
   <div><h1>Magic Slime 通知</h1><p>发布后，显示在 App 首页中间。关掉以后，用户还能在设置的 News 里看。</p></div>
-  <nav><a href="../maindraw/dashboard.html">MainDraw</a><a href="../growgrid/dashboard.html">GrowGrid</a></nav>
+  <nav class="apps"><a href="../maindraw/dashboard.html">MainDraw</a><a href="../growgrid/dashboard.html">GrowGrid</a><span>Magic Slime</span></nav>
 </header>
 <main>
 <form id="form" onsubmit="return false">
@@ -80,7 +85,11 @@ ul { margin: 0; padding: 12px 16px 12px 34px; border-radius: 14px; }
   <details><summary>发布用的 GitHub token</summary><p class="hint">和 MainDraw、GrowGrid 的页面共用，只存在这台浏览器里。</p>
     <div class="row"><input id="token" type="password" autocomplete="off" style="flex:1"><button type="button" id="keep">记住</button></div></details>
 </form>
-<aside class="phone" id="preview" aria-label="预览"></aside>
+<aside class="phone" aria-label="预览">
+  <i style="left:16px;top:20px"></i><i style="left:110px;top:20px"></i><i style="right:110px;top:20px"></i><i style="right:16px;top:20px"></i><i style="left:16px;top:76px"></i><i style="right:16px;top:76px;background:var(--ink)"></i>
+  <div id="preview"></div>
+  <div class="bar"><span>Lab</span><span>Shake</span><span>Shelf</span></div>
+</aside>
 </main>
 <script src="news-rules.js"></script>
 <script>
