@@ -1,13 +1,13 @@
 {
-  "notice": "New in **GrowGrid 1.5**: **Trip albums** turn the photos of one trip into an album, with the best ones picked for you. **Growth album** finds the best photos of someone for every month, and makes a year recap or a photo book with turning pages.",
-  "noticeZh": "**GrowGrid 1.5** 两个新功能：**旅行相册**把一次旅行的照片做成一册，还能帮你挑出精选；**成长相册**每个月挑出最好的照片，一年排成一本，能做年度回顾，也能做成会翻页的电子相册。",
+  "notice": "New in **GrowGrid 1.7**: **Large videos**. In Photo Sweep, see your videos from largest to smallest and play them. Tick the ones to delete, or just the ones to keep. Nothing is deleted until you confirm, and you can restore videos for 30 days.",
+  "noticeZh": "**GrowGrid 1.7** 新功能：**大视频**。在「断舍离」里，视频从大到小排好，点开就能看。勾选要删的，或者只勾要留的，其余一起删。你确认后才会删，30 天内都能恢复。",
   "card": {
     "version": 1,
-    "id": "2026-12-23T23:06:29Z",
+    "id": "2026-12-29T16:20:02Z",
     "accent": "persimmon",
     "image": {
-      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-5.jpg",
-      "alt": "Trip albums and Growth album"
+      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-7.jpg",
+      "alt": "Videos sorted by size, and one swiped to the trash"
     },
     "button": {
       "label": "Update now",
