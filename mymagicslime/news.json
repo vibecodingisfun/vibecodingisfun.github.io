@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "2026-12-31T11:09:12.381Z",
+  "until": "2027-02-01T04:59:00.000Z",
+  "minBuild": {
+    "ios": 7,
+    "android": 7
+  },
+  "image": "20261231110000-new-shapes.jpg",
+  "target": "lab",
+  "words": {
+    "en": {
+      "title": "31 new squishy shapes!",
+      "text": "Fruit, sweets and fast food are here. Squeeze a **strawberry**, a **donut** or a **burger**, then dip it in wax and crack it!\n\nOpen the Lab and tap **Shapes**. Two of each kind are free, and Full has them all.",
+      "button": "Open the Lab",
+      "alt": "Smiling squishy shapes: grapes, ice cream, pizza, watermelon, cupcake, strawberry, donut, burger, fries and a banana"
+    },
+    "es": {
+      "title": "¡31 formas nuevas!",
+      "text": "Llegaron las frutas, los dulces y la comida rápida. Aprieta una **fresa**, una **dona** o una **hamburguesa**, ¡y luego báñala en cera y rómpela!\n\nAbre el Lab y toca **Formas**. Dos de cada grupo son gratis; la versión completa las tiene todas.",
+      "button": "Abrir el Lab",
+      "alt": "Formas blanditas sonrientes: uvas, helado, pizza, sandía, cupcake, fresa, dona, hamburguesa, papas fritas y un plátano"
+    },
+    "pt": {
+      "title": "31 novas formas!",
+      "text": "Chegaram as frutas, os doces e o fast-food. Aperte um **morango**, uma **rosquinha** ou um **hambúrguer**, depois mergulhe na cera e quebre!\n\nAbra o Lab e toque em **Formas**. Duas de cada grupo são grátis; a versão completa tem todas.",
+      "button": "Abrir o Lab",
+      "alt": "Formas fofinhas sorrindo: uvas, sorvete, pizza, melancia, cupcake, morango, rosquinha, hambúrguer, batata frita e uma banana"
+    },
+    "id": {
+      "title": "31 bentuk baru!",
+      "text": "Buah, dessert, dan makanan cepat saji sudah hadir. Remas **stroberi**, **donat**, atau **burger**, lalu celupkan ke lilin dan pecahkan!\n\nBuka Lab dan ketuk **Bentuk**. Dua dari tiap kelompok gratis, dan versi lengkap punya semuanya.",
+      "button": "Buka Lab",
+      "alt": "Bentuk empuk yang tersenyum: anggur, es krim, pizza, semangka, cupcake, stroberi, donat, burger, kentang goreng, dan pisang"
+    },
+    "tr": {
+      "title": "31 yeni şekil!",
+      "text": "Meyveler, tatlılar ve fast food geldi. Bir **çileği**, bir **donutu** ya da bir **hamburgeri** sık, sonra muma batır ve kır!\n\nLab’ı aç ve **Şekiller**’e dokun. Her gruptan ikisi ücretsiz, tam sürümde hepsi var.",
+      "button": "Lab’ı aç",
+      "alt": "Gülümseyen yumuşacık şekiller: üzüm, dondurma, pizza, karpuz, cupcake, çilek, donut, hamburger, patates kızartması ve muz"
+    },
+    "ja": {
+      "title": "新しいかたちが31種類！",
+      "text": "フルーツ、スイーツ、ファストフードが登場。**イチゴ**や**ドーナツ**、**ハンバーガー**をぎゅっとして、ワックスにつけてパリッと割ってみてください！\n\nラボを開いて「**かたち**」をタップ。各シリーズ2種類は無料、フルバージョンなら全部使えます。",
+      "button": "ラボを開く",
+      "alt": "にっこり笑うぷにぷにのかたち：ブドウ、アイス、ピザ、スイカ、カップケーキ、イチゴ、ドーナツ、ハンバーガー、ポテト、バナナ"
+    },
+    "ko": {
+      "title": "말랑한 새 모양 31가지!",
+      "text": "과일, 디저트, 패스트푸드가 왔어요. **딸기**, **도넛**, **햄버거**를 꾹 누르고, 왁스에 담갔다가 톡 깨 보세요!\n\n실험실을 열고 **모양**을 누르세요. 종류마다 두 가지는 무료, 풀버전에서는 모두 쓸 수 있어요.",
+      "button": "실험실 열기",
+      "alt": "웃고 있는 말랑한 모양들: 포도, 아이스크림, 피자, 수박, 컵케이크, 딸기, 도넛, 햄버거, 감자튀김, 바나나"
+    },
+    "fr": {
+      "title": "31 nouvelles formes !",
+      "text": "Fruits, sucreries et fast-food sont arrivés. Presse une **fraise**, un **donut** ou un **burger**, trempe-les dans la cire et fais craquer la coque !\n\nOuvre le Labo et touche **Formes**. Deux de chaque série sont gratuites ; la version complète les a toutes.",
+      "button": "Ouvrir le Labo",
+      "alt": "Des formes molles qui sourient : raisin, glace, pizza, pastèque, cupcake, fraise, donut, burger, frites et une banane"
+    },
+    "de": {
+      "title": "31 neue Formen!",
+      "text": "Obst, Süßes und Fast Food sind da. Drück eine **Erdbeere**, einen **Donut** oder einen **Burger**, tauch die Form in Wachs und knack sie!\n\nÖffne das Labor und tippe auf **Formen**. Zwei von jeder Sorte sind gratis, die Vollversion hat alle.",
+      "button": "Zum Labor",
+      "alt": "Lächelnde knautschige Formen: Trauben, Eis, Pizza, Wassermelone, Cupcake, Erdbeere, Donut, Burger, Pommes und eine Banane"
+    },
+    "zh-Hans": {
+      "title": "新增31种软软的形状！",
+      "text": "水果、甜点和快餐来啦！捏一捏**草莓**、**甜甜圈**和**汉堡**，再裹上蜡，把蜡壳捏碎！\n\n打开实验室，点**形状**。每个系列有两种免费，完整版全部都能用。",
+      "button": "打开实验室",
+      "alt": "微笑的软软形状：葡萄、冰淇淋、披萨、西瓜、纸杯蛋糕、草莓、甜甜圈、汉堡、薯条和香蕉"
+    },
+    "zh-Hant": {
+      "title": "新增31種軟軟的形狀！",
+      "text": "水果、甜點和速食來啦！捏一捏**草莓**、**甜甜圈**和**漢堡**，再裹上蠟，把蠟殼捏碎！\n\n打開實驗室，點**形狀**。每個系列有兩種免費，完整版全部都能用。",
+      "button": "打開實驗室",
+      "alt": "微笑的軟軟形狀：葡萄、冰淇淋、披薩、西瓜、紙杯蛋糕、草莓、甜甜圈、漢堡、薯條和香蕉"
+    }
+  }
+}
