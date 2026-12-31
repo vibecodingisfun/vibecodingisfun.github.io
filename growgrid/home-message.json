@@ -1,18 +1,13 @@
 {
-  "notice": "New in **GrowGrid 1.7**: **Large videos**. In Photo Sweep, see your videos from largest to smallest and play them. Tick the ones to delete, or just the ones to keep. Nothing is deleted until you confirm, and you can restore videos for 30 days.",
-  "noticeZh": "**GrowGrid 1.7** 新功能：**大视频**。在「断舍离」里，视频从大到小排好，点开就能看。勾选要删的，或者只勾要留的，其余一起删。你确认后才会删，30 天内都能恢复。",
+  "notice": "**Look how much changed in one year.** The first tries, the silly faces, the ordinary Tuesdays. Tap **Growth Album** next to your child's name, and GrowGrid finds the best photos of every month. Then make a **Recap** of 2026 to keep. Can't see it? [Update GrowGrid](store)",
+  "noticeZh": "**这一年，孩子长大了多少？** 第一次的尝试，搞怪的表情，还有那些平平常常的下午，都在你的手机里。点孩子名字旁的**成长相册**，GrowGrid 会挑出每个月最好的照片，再点**年度回顾**，做成一张 2026 的卡片或一段视频，留作纪念。没看到？[更新 GrowGrid](store)",
   "card": {
     "version": 1,
-    "id": "2026-12-29T16:20:02Z",
+    "id": "2026-12-31T12:37:03Z",
     "accent": "persimmon",
     "image": {
-      "url": "https://vibecodingisfun.github.io/growgrid/notice/whats-new-1-7.jpg",
-      "alt": "Videos sorted by size, and one swiped to the trash"
-    },
-    "button": {
-      "label": "Update now",
-      "link": "store",
-      "labelZh": "更新到最新版"
+      "url": "https://vibecodingisfun.github.io/growgrid/notice/year-in-review-2026.jpg",
+      "alt": "A Year in Review card with twelve photos of a child, one for each month of 2026"
     }
   },
   "referral": true
